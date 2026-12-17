@@ -1,0 +1,3 @@
+streamlit>=1.40
+groq>=0.30
+gTTS>=2.5
